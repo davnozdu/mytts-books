@@ -1,5 +1,7 @@
 # MyTTS · подготовка книг к озвучке голосами персонажей
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Скрипт для компьютера. Указываете книгу EPUB, получаете файл `.mytts-book`. Загружаете его в MyTTS, и при
 чтении этой книги (в Moon+ Reader или другой читалке) реплики главных персонажей звучат их собственными
 голосами. Второстепенные персонажи читаются общими голосами «прочих» (мужским и женским), повествование —
@@ -201,3 +203,13 @@ python mytts_book.py export out/book                 # → .mytts-book
 - **Сборник определился как роман (или наоборот)** — `--scope section` или `--scope book`.
 - **MyTTS не узнаёт книгу при чтении** — убедитесь, что в MyTTS включены LLM-обработка и мультиголосовая
   озвучка, а текст в читалке — тот же, что в обработанном EPUB (другое издание с другим текстом не совпадёт).
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
